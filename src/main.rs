@@ -16,8 +16,14 @@ fn main() {
     y += 1;
     println!("y = {}", y);
     y = 0;
+
     for i in 0..3 {
         y += 1;
         println!("y = {}", y);
     }
+
+    let name: &str = "Alice";
+    let age = 30;
+    println!("{name} a {age} ans");
+    println!("{} a {} ans", name, age);
 }

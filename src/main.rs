@@ -9,4 +9,15 @@ fn main() {
     println!("x = {}", x);
     x = 6;
     println!("x = {}", x);
+
+    let mut y = 0;
+    y += 1;
+    y += 1;
+    y += 1;
+    println!("y = {}", y);
+    y = 0;
+    for i in 0..3 {
+        y += 1;
+        println!("y = {}", y);
+    }
 }

@@ -4,4 +4,9 @@ fn main() {
     let b = 32;
     println!("Bonjour {}", nom);
     println!("{}", a + b);
+
+    let mut x = 5;
+    println!("x = {}", x);
+    x = 6;
+    println!("x = {}", x);
 }

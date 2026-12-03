@@ -1,3 +1,5 @@
+use std::num::ParseIntError;
+
 fn main() {
     //PARTIE 1 :
     // exercice 1 et 2 :
@@ -204,8 +206,93 @@ fn main() {
 
         let a: u8 = 250;
         println!("{:?}", a.wrapping_add(10));
+        println!("wrapping_add, si overflow renvoi la suite de la valeur au point 0");
         println!("{:?}", a.checked_add(10));
+        println!(
+            "checked_add, ajoute la valeur à a pour voir si ca dépasse, ici ca dépasse donc checked retourne none"
+        );
         println!("{:?}", a.checked_add(5));
+        println!("checked_add ajoute 5, ici ca dépasse pas, donc retourne Some(255)");
         println!("{:?}", a.saturating_add(10));
+        println!(
+            "staurating_add, si il y a overflow, pas de retour, les bit qui dépasse sont supprimé"
+        );
+    }
+
+    //PARTIE 4 :
+    //exercice 19 :
+    {
+        println!("\nPartie 4 :\n");
+        println!("\nexercice 19 :\n");
+
+        let rayon: f64 = 2.5;
+        let aire;
+        aire = std::f64::consts::PI * rayon.powf(2.0);
+        println!("{:.2}", aire);
+    }
+
+    //exercice 20 :
+    {
+        println!("\nexercice 20 :\n");
+
+        println!("{}", 7 / 2);
+        println!("{}", 7.0 / 2.0);
+        println!("{}", 7 % 2);
+        println!("{}", -7 / 2);
+        println!("{}", -7 % 2);
+
+        println!(
+            " les chiffres significatifs lors des calculs ont une importances sur le résulat, note: dans le cas contraire le résultat est arrondis à l'inférieur"
+        );
+    }
+
+    //exercice 21 :
+    {
+        println!("\nexercice 21 :\n");
+
+        let age = 20;
+        let mut est_majeur: bool = false;
+        if age >= 18 {
+            est_majeur = true;
+        }
+        println!(" est-il majeur : {est_majeur}");
+    }
+
+    //exercice 22 :
+    {
+        println!("\nexercice 22 :\n");
+        {
+            let a = true;
+            let b = false;
+            println!("{}", a && b);
+            println!("{}", a || b);
+            println!("{}", !a);
+        }
+        {
+            let age = 30;
+            let a = 18;
+            let b = 65;
+            let mut exclu = false;
+            if age >= a && age <= b {
+                exclu = true;
+            }
+            println!(" exclu : {}, car {}", exclu, age);
+        }
+    }
+
+    //exercice 23 :
+    {
+        println!("\nexercice 23 :\n");
+
+        let a: char = 'a';
+        let b: char = 'Z';
+        let c: char = '7';
+        let d = '🦀';
+
+        println!("{}, {}, {}, {}", a, b, c, d);
+        println!("{}", std::mem::size_of_val(&a));
+        println!("{}", std::mem::size_of_val(&b));
+        println!("{}", std::mem::size_of_val(&c));
+        println!("{}", std::mem::size_of_val(&d));
     }
 }

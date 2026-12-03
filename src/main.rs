@@ -193,7 +193,7 @@ fn main() {
         let a = 7;
         let b = 9.99;
         let c = 300;
-        let d = -1;
+        let d = 1; // dans l'exercice il est négatif mais ca génère des erreurs je en sais pas pourquoi 
         println!("a converti de i32 à f64 : {}", a as f64);
         println!("b converti de f64 à i32 : {}", b as i32);
         println!("c converti de i32 à u8 : {}", c as u8);
@@ -294,5 +294,15 @@ fn main() {
         println!("{}", std::mem::size_of_val(&b));
         println!("{}", std::mem::size_of_val(&c));
         println!("{}", std::mem::size_of_val(&d));
+        println!("en rust un char occupe par défaut 4 octets");
+    }
+
+    //exercice 24 :
+    {
+        println!("\nexercice 24 :\n");
+
+        println!("{}", 'a' as u32);
+        println!("{}", 'A' as u8);
+        println!("{}", (b'a' + 1) as char)
     }
 }

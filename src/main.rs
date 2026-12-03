@@ -1,8 +1,8 @@
 fn main() {
     //PARTIE 1 :
     // exercice 1 et 2 :
-    println!("Partie 1 :");
-    println!("exercices 1 et 2 :");
+    println!("\nPartie 1 :\n");
+    println!("\nexercices 1 et 2 :\n");
 
     let nom = "Rust";
     let a = 10;
@@ -11,7 +11,7 @@ fn main() {
     println!("{}", a + b);
 
     // exercice 3 :
-    println!("exercice 3 :");
+    println!("\nexercice 3 :\n");
 
     let mut x = 5;
     println!("x = {}", x);
@@ -19,7 +19,7 @@ fn main() {
     println!("x = {}", x);
 
     //exercice 4 :
-    println!("exercice 4 :");
+    println!("\nexercice 4 :\n");
 
     // 1ere facon de faire :
 
@@ -38,14 +38,14 @@ fn main() {
     }
 
     // exercice 5 :
-    println!("exercice 5 :");
+    println!("\nexercice 5 :\n");
     let name: &str = "Alice";
     let age = 30;
     println!("{name} a {age} ans");
     println!("{} a {} ans", name, age);
 
     // exercice 6 :
-    println!("exercice 6 :");
+    println!("\nexercice 6 :\n");
 
     let mut z = 5;
     println!("z = {z}");
@@ -56,8 +56,8 @@ fn main() {
 
     // PARTIE 2 :
     //exercice 7 :
-    println!("Partie 2 :");
-    println!("exercice 7 :");
+    println!("\nPartie 2 :\n");
+    println!("\nexercice 7 :\n");
 
     //essai par déclaration d'une variable(ce n'est donc pas une constante, puis pas en snake_case, donc ca ne fonctionne pas)
     //let SECONDE_PAR_JOUR= 24 * 60 * 60;
@@ -72,17 +72,29 @@ fn main() {
     //println!("{SECONDE_PAR_JOUR_3}");
 
     //exercice 8 :
-    println!("exercice 8 :");
+    println!("\nexercice 8 :\n");
     let espaces = "   ";
     let espaces = espaces.len();
     println!("il y a {} caratères", espaces);
 
     //exercice 9:
-    println!("exercice 9 :");
+    println!("\nexercice 9 :\n");
     /*
     let mut espaces = "   ";
     espaces = espaces.len();
     println!("il y a {} caratères", espaces);
     */
-    println!("")
+    println!(
+        "il y a une erreur car le type de donnée ne correspond pas, espace = str, len= bytes not char"
+    );
+
+    //exercice 10:
+    println!("\nexercice 10 :\n");
+
+    let c = 1;
+    {
+        let c = 2;
+        println!("{c}");
+    }
+    println!("{c}");
 }

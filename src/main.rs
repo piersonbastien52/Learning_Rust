@@ -1,6 +1,8 @@
 fn main() {
     //PARTIE 1 :
     // exercice 1 et 2 :
+    println!("Partie 1 :");
+    println!("exercices 1 et 2 :");
 
     let nom = "Rust";
     let a = 10;
@@ -9,6 +11,7 @@ fn main() {
     println!("{}", a + b);
 
     // exercice 3 :
+    println!("exercice 3 :");
 
     let mut x = 5;
     println!("x = {}", x);
@@ -16,6 +19,8 @@ fn main() {
     println!("x = {}", x);
 
     //exercice 4 :
+    println!("exercice 4 :");
+
     // 1ere facon de faire :
 
     let mut y = 0;
@@ -33,13 +38,14 @@ fn main() {
     }
 
     // exercice 5 :
-
+    println!("exercice 5 :");
     let name: &str = "Alice";
     let age = 30;
     println!("{name} a {age} ans");
     println!("{} a {} ans", name, age);
 
     // exercice 6 :
+    println!("exercice 6 :");
 
     let mut z = 5;
     println!("z = {z}");
@@ -50,6 +56,8 @@ fn main() {
 
     // PARTIE 2 :
     //exercice 7 :
+    println!("Partie 2 :");
+    println!("exercice 7 :");
 
     //essai par déclaration d'une variable(ce n'est donc pas une constante, puis pas en snake_case, donc ca ne fonctionne pas)
     //let SECONDE_PAR_JOUR= 24 * 60 * 60;
@@ -64,7 +72,17 @@ fn main() {
     //println!("{SECONDE_PAR_JOUR_3}");
 
     //exercice 8 :
+    println!("exercice 8 :");
     let espaces = "   ";
     let espaces = espaces.len();
     println!("il y a {} caratères", espaces);
+
+    //exercice 9:
+    println!("exercice 9 :");
+    /*
+    let mut espaces = "   ";
+    espaces = espaces.len();
+    println!("il y a {} caratères", espaces);
+    */
+    println!("")
 }

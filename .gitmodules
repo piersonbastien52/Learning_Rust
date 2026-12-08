@@ -1,0 +1,6 @@
+[submodule "cargo_new_exos"]
+	path = cargo_new_exos
+	url = https://github.com/piersonbastien52/Learning_Rust.git
+[submodule "guess_my_number"]
+	path = guess_my_number
+	url = https://github.com/piersonbastien52/Learning_Rust.git

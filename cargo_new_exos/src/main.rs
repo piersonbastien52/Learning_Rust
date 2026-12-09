@@ -306,5 +306,42 @@ fn main() {
         println!("{}", (b'a' + 1) as char)
     }
 
-    
+    //PARTIE 5 :
+    //exercice 25 :
+    {
+        println!("\nPartie 5 :\n");
+        println!("\nexercice 25 :\n");
+
+        let points = (3, 4);
+        println!("{:?}", points)
+    }
+
+    //exercice 26 :
+    {
+        println!("\nexercice 26 :\n");
+
+        let personne = ("Alice", 30, 1.68);
+        println!("{}, {}, {}", personne.0, personne.1, personne.2);
+        let (nom, age, taille) = personne;
+        println!("{}, {}, {}", nom, age, taille);
+    }
+
+    //exercice 27 :
+    {
+        println!("\nexercice 27 :\n");
+
+        let tab = [10, 20, 30, 40, 50];
+        println!("{}", tab[0]);
+        println!("{}", tab[tab.len() - 1]);
+        println!("{}", tab.len());
+    }
+
+    //exercice 28 :
+    {
+        println!("\nexercice 28 :\n");
+
+        let mut notes = [0; 5];
+        notes[2] = 15;
+        println!("{:?}", notes);
+    }
 }

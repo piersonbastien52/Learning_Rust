@@ -1,0 +1,29 @@
+    Blocking waiting for file lock on package cache
+    Checking zerocopy v0.8.66
+    Checking glam v0.27.0
+    Checking miniquad v0.4.11
+    Checking ttf-parser v0.25.1
+    Checking image v0.24.9
+    Checking fontdue v0.9.5
+    Checking macroquad v0.4.16
+    Checking ppv-lite86 v0.2.21
+    Checking rand_chacha v0.9.0
+    Checking rand v0.9.5
+    Checking demineur v0.1.0 (/home/bastien/Documents/Coda_/Rust/demineur)
+warning: unused dependency `macroquad`
+ --> Cargo.toml:8:1
+  |
+8 | macroquad = "0.4"
+  | ^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `macroquad`
+warning: unused dependency `rand`
+ --> Cargo.toml:7:1
+  |
+7 | rand = "0.9"
+  | ^^^^^^^^^^^^
+  |
+help: consider removing the dependency on `rand`
+warning: `demineur` (manifest) generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.38s

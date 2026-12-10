@@ -344,4 +344,32 @@ fn main() {
         notes[2] = 15;
         println!("{:?}", notes);
     }
+
+    //PARTIE 6 :
+    //exercice 29 :
+    {
+        println!("\nPartie 6 :\n");
+        println!("\nexercice 29 :\n");
+
+        let s1: &str = "Bonjour";
+        let mut s2 = String::from("Bonjour");
+        s2.push_str(" le monde");
+        println!("{} / {}", s1, s2);
+        println!("{}", s2.len());
+    }
+
+    //exercice 30 :
+    {
+        println!("\nexercice 30 :\n");
+
+        let nom = "Alice";
+        let age = 30;
+        let taille = 1.68;
+        let initial = "A";
+        let majeur = false;
+        if age >= 18 {
+            majeur = true
+        }
+        let temperature = 25;
+    }
 }
